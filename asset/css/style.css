@@ -1,0 +1,44 @@
+@font-face {
+    font-family: iransans;
+    src: url(/asset/font/A-Iranian-Sans/Iranian\ Sans.ttf) , format("truetype");
+}
+
+
+*{
+    font-family: iransans;
+    direction: rtl;
+text-align: right;
+    box-sizing: border-box;
+}
+
+.bg-gray{
+    background-color: #404E67;
+    color: #dcdcdc;
+}
+
+.header{
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 100%;
+    background-color: sandybrown;
+    line-height: 3.5rem;
+    display: flex;
+    justify-content: space-around ;
+    z-index: 1000;
+    align-items: stretch;
+}
+
+.logo{
+    /* max-width: 5rem; */
+}
+
+.side-header{
+    flex: 0 0 14rem;
+}
+
+
+.body-header{
+    background-color: gray;
+    width: calc(100% - 14rem);
+}
